@@ -1,0 +1,7 @@
+{
+  "name": "AgriSmart AI",
+  "description": "AI-powered crop yield prediction and plant disease detection system for farmers.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
